@@ -1,2 +1,209 @@
 <?xml version="1.0" encoding="utf-8"?>
-<index version="1" name="nanomi ReaScripts"/>
+<index version="1" name="nanomi ReaScripts" commit="b9b56a7c2b3b3088c1824b091462d67c8f7a089f">
+  <category name="Midi">
+    <reapack name="nanomi_velocity_curve.lua" type="script" desc="MIDI velocity curve draw">
+      <metadata>
+        <description><![CDATA[{\rtf1\ansi\deff0{\fonttbl{\f0 \fswiss Helvetica;}{\f1 \fmodern Courier;}}
+{\colortbl;\red255\green0\blue0;\red0\green0\blue255;}
+\widowctrl\hyphauto
+
+{\pard \ql \f0 \sa180 \li0 \fi0 Drag across the velocity lane to draw a velocity line or curve.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 Needs the SWS extension and js_ReaScriptAPI (install both first).\par}
+}
+]]></description>
+      </metadata>
+      <version name="1.0" author="nanomi" time="2026-12-26T13:53:34Z">
+        <source main="midi_editor">https://github.com/nanominanomi/nanomi-reaperScript/raw/b9b56a7c2b3b3088c1824b091462d67c8f7a089f/Midi/nanomi_velocity_curve.lua</source>
+      </version>
+    </reapack>
+  </category>
+  <category name="Misc">
+    <reapack name="nanomi_is-it-subproject.lua" type="script" desc="Toggle state: is selected item a subproject">
+      <metadata>
+        <description><![CDATA[{\rtf1\ansi\deff0{\fonttbl{\f0 \fswiss Helvetica;}{\f1 \fmodern Courier;}}
+{\colortbl;\red255\green0\blue0;\red0\green0\blue255;}
+\widowctrl\hyphauto
+
+{\pard \ql \f0 \sa180 \li0 \fi0 Lights up its toolbar button when the selected item is a subproject.\par}
+}
+]]></description>
+      </metadata>
+      <version name="1.0" author="nanomi" time="2026-12-26T13:53:34Z">
+        <source main="main">https://github.com/nanominanomi/nanomi-reaperScript/raw/b9b56a7c2b3b3088c1824b091462d67c8f7a089f/Misc/nanomi_is-it-subproject.lua</source>
+      </version>
+    </reapack>
+    <reapack name="nanomi_item-type-check.lua" type="script" desc="Toggle state: is selected item audio">
+      <metadata>
+        <description><![CDATA[{\rtf1\ansi\deff0{\fonttbl{\f0 \fswiss Helvetica;}{\f1 \fmodern Courier;}}
+{\colortbl;\red255\green0\blue0;\red0\green0\blue255;}
+\widowctrl\hyphauto
+
+{\pard \ql \f0 \sa180 \li0 \fi0 Lights up its toolbar button when the selected item is not MIDI.\par}
+}
+]]></description>
+      </metadata>
+      <version name="1.0" author="nanomi" time="2026-12-26T13:53:34Z">
+        <source main="main">https://github.com/nanominanomi/nanomi-reaperScript/raw/b9b56a7c2b3b3088c1824b091462d67c8f7a089f/Misc/nanomi_item-type-check.lua</source>
+      </version>
+    </reapack>
+  </category>
+  <category name="QuickFx">
+    <reapack name="nanomi_QuickFx_Dynamics.lua" type="script" desc="QuickFx - Dynamics">
+      <metadata>
+        <description><![CDATA[{\rtf1\ansi\deff0{\fonttbl{\f0 \fswiss Helvetica;}{\f1 \fmodern Courier;}}
+{\colortbl;\red255\green0\blue0;\red0\green0\blue255;}
+\widowctrl\hyphauto
+
+{\pard \ql \f0 \sa180 \li0 \fi0 Popup menu that adds one of your most used fx to the selected track.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 Edit FX_LIST at the top of the script to set your own plugins. Updating the script resets the list, so keep a copy.\par}
+}
+]]></description>
+      </metadata>
+      <version name="1.0" author="nanomi" time="2026-12-26T13:53:34Z">
+        <source main="main">https://github.com/nanominanomi/nanomi-reaperScript/raw/b9b56a7c2b3b3088c1824b091462d67c8f7a089f/QuickFx/nanomi_QuickFx_Dynamics.lua</source>
+      </version>
+    </reapack>
+    <reapack name="nanomi_QuickFx_EQ.lua" type="script" desc="QuickFx - EQ">
+      <metadata>
+        <description><![CDATA[{\rtf1\ansi\deff0{\fonttbl{\f0 \fswiss Helvetica;}{\f1 \fmodern Courier;}}
+{\colortbl;\red255\green0\blue0;\red0\green0\blue255;}
+\widowctrl\hyphauto
+
+{\pard \ql \f0 \sa180 \li0 \fi0 Popup menu that adds one of your most used fx to the selected track.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 Edit FX_LIST at the top of the script to set your own plugins. Updating the script resets the list, so keep a copy.\par}
+}
+]]></description>
+      </metadata>
+      <version name="1.0" author="nanomi" time="2026-12-26T13:53:34Z">
+        <source main="main">https://github.com/nanominanomi/nanomi-reaperScript/raw/b9b56a7c2b3b3088c1824b091462d67c8f7a089f/QuickFx/nanomi_QuickFx_EQ.lua</source>
+      </version>
+    </reapack>
+    <reapack name="nanomi_QuickFx_Instrument.lua" type="script" desc="QuickFx - Instrument">
+      <metadata>
+        <description><![CDATA[{\rtf1\ansi\deff0{\fonttbl{\f0 \fswiss Helvetica;}{\f1 \fmodern Courier;}}
+{\colortbl;\red255\green0\blue0;\red0\green0\blue255;}
+\widowctrl\hyphauto
+
+{\pard \ql \f0 \sa180 \li0 \fi0 Popup menu that adds one of your most used fx to the selected track.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 Edit FX_LIST at the top of the script to set your own plugins. Updating the script resets the list, so keep a copy.\par}
+}
+]]></description>
+      </metadata>
+      <version name="1.0" author="nanomi" time="2026-12-26T13:53:34Z">
+        <source main="main">https://github.com/nanominanomi/nanomi-reaperScript/raw/b9b56a7c2b3b3088c1824b091462d67c8f7a089f/QuickFx/nanomi_QuickFx_Instrument.lua</source>
+      </version>
+    </reapack>
+    <reapack name="nanomi_QuickFx_Others.lua" type="script" desc="QuickFx - Others">
+      <metadata>
+        <description><![CDATA[{\rtf1\ansi\deff0{\fonttbl{\f0 \fswiss Helvetica;}{\f1 \fmodern Courier;}}
+{\colortbl;\red255\green0\blue0;\red0\green0\blue255;}
+\widowctrl\hyphauto
+
+{\pard \ql \f0 \sa180 \li0 \fi0 Popup menu that adds one of your most used fx to the selected track.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 Edit FX_LIST at the top of the script to set your own plugins. Updating the script resets the list, so keep a copy.\par}
+}
+]]></description>
+      </metadata>
+      <version name="1.0" author="nanomi" time="2026-12-26T13:53:34Z">
+        <source main="main">https://github.com/nanominanomi/nanomi-reaperScript/raw/b9b56a7c2b3b3088c1824b091462d67c8f7a089f/QuickFx/nanomi_QuickFx_Others.lua</source>
+      </version>
+    </reapack>
+    <reapack name="nanomi_QuickFx_Synth.lua" type="script" desc="QuickFx - Synth">
+      <metadata>
+        <description><![CDATA[{\rtf1\ansi\deff0{\fonttbl{\f0 \fswiss Helvetica;}{\f1 \fmodern Courier;}}
+{\colortbl;\red255\green0\blue0;\red0\green0\blue255;}
+\widowctrl\hyphauto
+
+{\pard \ql \f0 \sa180 \li0 \fi0 Popup menu that adds one of your most used fx to the selected track.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 Edit FX_LIST at the top of the script to set your own plugins. Updating the script resets the list, so keep a copy.\par}
+}
+]]></description>
+      </metadata>
+      <version name="1.0" author="nanomi" time="2026-12-26T13:53:34Z">
+        <source main="main">https://github.com/nanominanomi/nanomi-reaperScript/raw/b9b56a7c2b3b3088c1824b091462d67c8f7a089f/QuickFx/nanomi_QuickFx_Synth.lua</source>
+      </version>
+    </reapack>
+  </category>
+  <category name="ScaleItems">
+    <reapack name="Scale items to 200%.lua" type="script" desc="Scale selected items to 200%">
+      <metadata>
+        <description><![CDATA[{\rtf1\ansi\deff0{\fonttbl{\f0 \fswiss Helvetica;}{\f1 \fmodern Courier;}}
+{\colortbl;\red255\green0\blue0;\red0\green0\blue255;}
+\widowctrl\hyphauto
+
+{\pard \ql \f0 \sa180 \li0 \fi0 Scales position and length, anchored to the earliest selected item.\par}
+}
+]]></description>
+      </metadata>
+      <version name="1.0" author="nanomi" time="2026-12-26T13:53:34Z">
+        <source main="main">https://github.com/nanominanomi/nanomi-reaperScript/raw/b9b56a7c2b3b3088c1824b091462d67c8f7a089f/ScaleItems/Scale%20items%20to%20200%25.lua</source>
+      </version>
+    </reapack>
+    <reapack name="Scale items to 50%.lua" type="script" desc="Scale selected items to 50%">
+      <metadata>
+        <description><![CDATA[{\rtf1\ansi\deff0{\fonttbl{\f0 \fswiss Helvetica;}{\f1 \fmodern Courier;}}
+{\colortbl;\red255\green0\blue0;\red0\green0\blue255;}
+\widowctrl\hyphauto
+
+{\pard \ql \f0 \sa180 \li0 \fi0 Scales position and length, anchored to the earliest selected item.\par}
+}
+]]></description>
+      </metadata>
+      <version name="1.0" author="nanomi" time="2026-12-26T13:53:34Z">
+        <source main="main">https://github.com/nanominanomi/nanomi-reaperScript/raw/b9b56a7c2b3b3088c1824b091462d67c8f7a089f/ScaleItems/Scale%20items%20to%2050%25.lua</source>
+      </version>
+    </reapack>
+    <reapack name="Scale notes to 200%.lua" type="script" desc="Scale selected MIDI notes to 200%">
+      <metadata>
+        <description><![CDATA[{\rtf1\ansi\deff0{\fonttbl{\f0 \fswiss Helvetica;}{\f1 \fmodern Courier;}}
+{\colortbl;\red255\green0\blue0;\red0\green0\blue255;}
+\widowctrl\hyphauto
+
+{\pard \ql \f0 \sa180 \li0 \fi0 Scales position and length, anchored to the earliest selected note.\par}
+}
+]]></description>
+      </metadata>
+      <version name="1.0" author="nanomi" time="2026-12-26T13:53:34Z">
+        <source main="midi_editor">https://github.com/nanominanomi/nanomi-reaperScript/raw/b9b56a7c2b3b3088c1824b091462d67c8f7a089f/ScaleItems/Scale%20notes%20to%20200%25.lua</source>
+      </version>
+    </reapack>
+    <reapack name="Scale notes to 50%.lua" type="script" desc="Scale selected MIDI notes to 50%">
+      <metadata>
+        <description><![CDATA[{\rtf1\ansi\deff0{\fonttbl{\f0 \fswiss Helvetica;}{\f1 \fmodern Courier;}}
+{\colortbl;\red255\green0\blue0;\red0\green0\blue255;}
+\widowctrl\hyphauto
+
+{\pard \ql \f0 \sa180 \li0 \fi0 Scales position and length, anchored to the earliest selected note.\par}
+}
+]]></description>
+      </metadata>
+      <version name="1.0" author="nanomi" time="2026-12-26T13:53:34Z">
+        <source main="midi_editor">https://github.com/nanominanomi/nanomi-reaperScript/raw/b9b56a7c2b3b3088c1824b091462d67c8f7a089f/ScaleItems/Scale%20notes%20to%2050%25.lua</source>
+      </version>
+    </reapack>
+  </category>
+  <metadata>
+    <description><![CDATA[{\rtf1\ansi\deff0{\fonttbl{\f0 \fswiss Helvetica;}{\f1 \fmodern Courier;}}
+{\colortbl;\red255\green0\blue0;\red0\green0\blue255;}
+\widowctrl\hyphauto
+
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel0 \b \fs36 nanomi ReaScripts\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 scripts for REAPER by nanomi.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel1 \b \fs32 install\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 1.\tx360\tab install {\field{\*\fldinst{HYPERLINK "https://reapack.com"}}{\fldrslt{\ul
+ReaPack
+}}}
+\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 2.\tx360\tab in REAPER, go to Extensions > ReaPack > Import repositories\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 3.\tx360\tab paste this and hit ok:\sa180\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \f1 https://github.com/nanominanomi/nanomi-reaperScript/raw/main/index.xml\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 4.\tx360\tab go to Extensions > ReaPack > Browse packages, search "nanomi", install what you want\sa180\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel1 \b \fs32 scripts\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab {\b QuickFx}: popup menus for adding your most used fx to the selected track\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab {\b ScaleItems}: scale selected items or midi notes to 50% / 200%\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab {\b Midi}: draw velocity curves (needs SWS and js_ReaScriptAPI)\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab {\b Misc}: toolbar toggles that show what type of item is selected\sa180\par}
+}
+]]></description>
+  </metadata>
+</index>
