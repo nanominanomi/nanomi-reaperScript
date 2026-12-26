@@ -1,3 +1,10 @@
+-- @description Scale selected MIDI notes to 50%
+-- @author nanomi
+-- @version 1.0
+-- @provides [main=midi_editor] .
+-- @about
+--   Scales position and length, anchored to the earliest selected note.
+
 -- Scale selected MIDI notes to 50%, using earliest note as anchor
 
 local take = reaper.MIDIEditor_GetTake(reaper.MIDIEditor_GetActive())

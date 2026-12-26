@@ -1,3 +1,12 @@
+-- @description MIDI velocity curve draw
+-- @author nanomi
+-- @version 1.0
+-- @provides [main=midi_editor] .
+-- @about
+--   Drag across the velocity lane to draw a velocity line or curve.
+--
+--   Needs the SWS extension and js_ReaScriptAPI (install both first).
+
 -- ============================================================
 --   MIDI Velocity Curve Draw  (v1.0)
 -- ============================================================

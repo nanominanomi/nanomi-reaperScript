@@ -1,3 +1,11 @@
+-- @description QuickFx - Others
+-- @author nanomi
+-- @version 1.0
+-- @about
+--   Popup menu that adds one of your most used fx to the selected track.
+--
+--   Edit FX_LIST at the top of the script to set your own plugins. Updating the script resets the list, so keep a copy.
+
 -- ============================================================
 -- QuickFx-Instrument: Select your most used instruments
 -- ============================================================

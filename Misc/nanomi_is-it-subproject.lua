@@ -1,3 +1,9 @@
+-- @description Toggle state: is selected item a subproject
+-- @author nanomi
+-- @version 1.0
+-- @about
+--   Lights up its toolbar button when the selected item is a subproject.
+
 -- Tell REAPER this script supports a toggle state
 reaper.set_action_options(1)
 

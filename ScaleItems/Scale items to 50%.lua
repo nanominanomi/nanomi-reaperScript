@@ -1,3 +1,9 @@
+-- @description Scale selected items to 50%
+-- @author nanomi
+-- @version 1.0
+-- @about
+--   Scales position and length, anchored to the earliest selected item.
+
 -- Arrange: Scale selected items to 50% (anchor = earliest item)
 
 local item_count = reaper.CountSelectedMediaItems(0)
